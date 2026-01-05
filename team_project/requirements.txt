@@ -1,0 +1,18 @@
+# CV Pipeline Requirements
+# Core deep learning frameworks
+torch>=2.0.0
+transformers>=4.30.0
+
+# Image processing
+opencv-python>=4.8.0
+pillow>=10.0.0
+
+# Visualization
+matplotlib>=3.7.0
+
+# NLP
+nltk>=3.8.0
+spacy>=3.6.0
+
+# Utilities
+numpy>=1.24.0
